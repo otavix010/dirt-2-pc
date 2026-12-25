@@ -4,6 +4,14 @@ O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atual
 "## <data> · <versão>" e o texto em português (### pt), inglês (### en) e, quando houver, espanhol (### es).
 As mais novas ficam em cima.
 
+## 25/12/2026 · engine 1.0.14
+### pt
+- **Motor:** atualização interna do motor gráfico, sem mudança visível neste jogo.
+### en
+- **Engine:** internal graphics engine update, with no visible change in this game.
+### es
+- **Motor:** actualización interna del motor gráfico, sin cambios visibles en este juego.
+
 ## 25/12/2026 · engine 1.0.13
 ### pt
 - **Estabilidade:** corrigida uma leitura de memória inválida nas animações, que podia travar a placa de vídeo no Linux (visto no Army of Two).
