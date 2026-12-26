@@ -4,12 +4,15 @@ O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atual
 "## <data> · <versão>" e o texto em português (### pt), inglês (### en) e, quando houver, espanhol (### es).
 As mais novas ficam em cima.
 
-## 25/12/2026 · engine 1.0.14
+## 26/12/2026 · engine 1.0.14
 ### pt
+- **Estabilidade:** corrigida uma trava rara em que o jogo congelava de vez, com a imagem e o som parados.
 - **Motor:** atualização interna do motor gráfico, sem mudança visível neste jogo.
 ### en
+- **Stability:** fixed a rare freeze in which the game stopped for good, picture and sound.
 - **Engine:** internal graphics engine update, with no visible change in this game.
 ### es
+- **Estabilidad:** corregido un bloqueo poco frecuente en el que el juego se congelaba del todo, imagen y sonido.
 - **Motor:** actualización interna del motor gráfico, sin cambios visibles en este juego.
 
 ## 25/12/2026 · engine 1.0.13
